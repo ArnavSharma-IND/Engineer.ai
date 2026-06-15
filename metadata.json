@@ -1,0 +1,6 @@
+{
+  "name": "Multi-Language Engineering Chatbot",
+  "description": "An interactive multilingual AI assistant that explains complex engineering concepts across mechanical, electrical, electronics, civil, and computer science domains. Features real-time translation, voice input/output, interactive equation rendering, dynamic diagrams, and practice quizzes in 8 languages.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
