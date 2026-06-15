@@ -1,20 +1,103 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🌍 Multi-Language Engineering Chatbot
 
-# Run and deploy your AI Studio app
+> Breaking Language Barriers in Engineering Education
 
-This contains everything you need to run your app locally.
+## 📌 Overview
 
-View your app in AI Studio: https://ai.studio/apps/ea4c925d-0ad7-4d4c-96e8-34dcc258b679
+The Multi-Language Engineering Chatbot enables students to ask engineering questions in their native language and receive accurate, localized explanations.
 
-## Run Locally
+Powered by Large Language Models, the chatbot supports multilingual conversations across multiple engineering disciplines.
 
-**Prerequisites:**  Node.js
+---
 
+## 🚀 Problem Statement
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Many students struggle with engineering concepts because educational content is primarily available in English.
+
+This creates barriers for learning and reduces accessibility.
+
+The chatbot bridges this gap through multilingual AI assistance.
+
+---
+
+## ✨ Key Features
+
+### 🌐 Multi-Language Support
+
+Supported Languages:
+
+* English
+* Hindi
+* Bengali
+* Tamil
+* Telugu
+* Marathi
+* Spanish
+* French
+
+### 🤖 AI Tutor
+
+Supports:
+
+* Mechanical Engineering
+* Electrical Engineering
+* Civil Engineering
+* Computer Science
+* Electronics Engineering
+
+### 🎤 Voice Features
+
+* Speech-to-Text
+* Text-to-Speech
+* Voice interactions
+
+### 📚 Learning Features
+
+* Formula explanations
+* Step-by-step solutions
+* Localized examples
+* Practice questions
+
+### 📈 Advanced Features
+
+* Equation rendering
+* Diagram generation
+* Quiz generation
+* Progress tracking
+
+---
+
+## 🛠 Technology Stack
+
+* Next.js
+* FastAPI
+* PostgreSQL
+* Claude API
+* Whisper API
+* Translation APIs
+
+---
+
+## 🎯 Target Users
+
+* Engineering Students
+* Teachers
+* Competitive Exam Aspirants
+* Self-learners
+
+---
+
+## 🌟 Future Enhancements
+
+* Offline mode
+* Regional dialect support
+* AR-based learning
+* Real-time classroom integration
+
+---
+
+## 💡 Vision
+
+Make engineering education accessible to every student regardless of language.
+
+**"Learn Engineering in Your Language." 🌎**
